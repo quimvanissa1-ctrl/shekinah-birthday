@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#21102F">
+<title>Happy Birthday, Shekinah! ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button class="mute" id="mute" hidden aria-label="Mute music" aria-pressed="false">🔊</button>
+<main>
+  <!-- Scene 1: cake -->
+  <section class="scene on" id="sceneCake" aria-labelledby="t1">
+    <h1 id="t1" class="script">Happy Birthday, Shekinah! ❤️</h1>
+    <p class="glass">Make a wish and blow out your candles.</p>
+    <div class="stage"><div class="aura"></div>
+      <div class="cake" id="cake">
+        <div class="plate"></div>
+        <div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"><span>❤</span></div>
+        <button class="candle" style="left:83px;bottom:224px" aria-label="Blow out candle 1"><i class="wax"></i><i class="wick"></i><i class="flame"></i></button>
+        <button class="candle" style="left:111px;bottom:230px" aria-label="Blow out candle 2"><i class="wax"></i><i class="wick"></i><i class="flame"></i></button>
+        <button class="candle" style="left:139px;bottom:234px" aria-label="Blow out candle 3"><i class="wax"></i><i class="wick"></i><i class="flame"></i></button>
+        <button class="candle" style="left:167px;bottom:230px" aria-label="Blow out candle 4"><i class="wax"></i><i class="wick"></i><i class="flame"></i></button>
+        <button class="candle" style="left:195px;bottom:224px" aria-label="Blow out candle 5"><i class="wax"></i><i class="wick"></i><i class="flame"></i></button>
+      </div>
+    </div>
+    <button class="btn" id="blow" data-focus>Blow Out the Candles</button>
+    <p class="sr" id="status" aria-live="polite"></p>
+  </section>
+
+  <!-- Scene 2: gift -->
+  <section class="scene" id="sceneGift" aria-labelledby="t2" inert>
+    <p id="t2" class="script sm">There's one more little surprise for you...</p>
+    <div class="gstage"><div class="aura"></div>
+      <div class="float">
+        <div class="orbit" aria-hidden="true"><span style="--i:0;--y:-50px">✦</span><span style="--i:1;--y:20px">★</span><span style="--i:2;--y:-10px">❤</span><span style="--i:3;--y:50px">✦</span><span style="--i:4;--y:-40px">★</span><span style="--i:5;--y:10px">✧</span></div>
+        <div class="gift" id="giftBox" aria-hidden="true">
+          <div class="body"><i class="f front"></i><i class="f back"></i><i class="f left"></i><i class="f right"></i><i class="glowtop"></i></div>
+          <div class="lid"><i class="f front"></i><i class="f back"></i><i class="f left"></i><i class="f right"></i><i class="f top"></i>
+            <div class="bow"><div><u></u><u></u><b></b></div><div><u></u><u></u><b></b></div></div></div>
+        </div>
+      </div>
+    </div>
+    <button class="btn" id="openGift" data-focus>Open Your Gift 🎁</button>
+  </section>
+
+  <!-- Scene 3: card -->
+  <section class="scene" id="sceneCard" aria-labelledby="cardTitle" inert>
+    <article class="card">
+      <span class="deco d1" aria-hidden="true">✦</span><span class="deco d2" aria-hidden="true">❤</span><span class="deco d3" aria-hidden="true">★</span><span class="deco d4" aria-hidden="true">✦</span>
+      <div class="frame" aria-hidden="false">
+        <img id="photo" src="assets/shekinah.jpg" alt="Portrait of Shekinah">
+        <div class="ph" aria-hidden="true">❤</div>
+      </div>
+      <h2 id="cardTitle">HAPPY BIRTHDAY, SHEKINAH! ❤️</h2>
+      <div class="note">
+        <p>May your new year be filled with beautiful moments, endless laughter, answered prayers and countless reasons to smile. May you keep growing, shining and becoming everything you're meant to be.</p>
+        <p>You deserve all the beautiful things life has to offer. Keep being amazing! 💗✨</p>
+      </div>
+      <button class="btn" id="again" data-focus>Celebrate Again ✨</button>
+    </article>
+  </section>
+</main>
+<div id="fx" aria-hidden="true"></div>
+<script src="script.js" defer></script>
+</body>
+</html>
